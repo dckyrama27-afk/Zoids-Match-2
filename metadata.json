@@ -1,0 +1,6 @@
+{
+  "name": "Iron Beast Arena",
+  "description": "Game fighting 3D satu lawan satu (1v1) bergaya Tekken dengan 30 karakter Mecha Animal berteknologi tinggi, 6 arena dinamis, sistem parry, juggle, dan Overdrive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
